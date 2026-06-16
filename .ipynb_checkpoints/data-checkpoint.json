@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Jitu",
+    "feedback": "Good",
+    "rating": 4,
+    "age": 22
+  },
+  {
+    "name": "Jitu2",
+    "feedback": "Good2",
+    "rating": 4.5,
+    "age": 22
+  },
+  {
+    "name": "Jitu3",
+    "feedback": "Good3",
+    "rating": "four",
+    "age": 22
+  },
+  {
+    "name": "Jitu3",
+    "feedback": "Good4",
+    "rating": 4
+  }
+]
